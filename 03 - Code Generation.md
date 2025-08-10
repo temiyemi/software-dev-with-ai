@@ -1,4 +1,4 @@
-# Code Generation
+# Code Generation Prompts
 
 ```
 I need to implement [specific functionality] in [programming language].

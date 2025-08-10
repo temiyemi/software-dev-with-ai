@@ -20,3 +20,6 @@ Based on [Aalap Davjekar's](https://medium.com/@aalapdavjekar) [article](https:/
 * [Code Optimization](/07%20-%20Code%20Optimization.md) Prompts
 * [Version Control](/08%20-%20Version%20Control.md) Prompts
 
+#### Credits
+
+[Aalap Davjekar](https://github.com/aalapd)
